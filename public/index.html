@@ -563,7 +563,7 @@
 
   async function triggerCheck() {
     showToast('Checking today\'s birthdays…', 'info');
-    const res = await fetch('/api/trigger-check', { method: 'POST' });
+    const res = await fetch('/api/users/trigger-check', { method: 'POST' });
     const data = await res.json();
     if (data.celebrantsToday === 0) {
       showToast('No birthdays today', 'info');
